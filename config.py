@@ -19,5 +19,5 @@ MONGODB_CLUSTER = os.getenv('MONGODB_CLUSTER')
 MONGODB_URI = f"mongodb+srv://{MONGODB_USERNAME}:{MONGODB_PASSWORD}@{MONGODB_CLUSTER}"
 
 # Initialize the Clients 
-openai_client = OpenAI(api_key=OPENAI_API_KEY)
-elevenlabs_client = ElevenLabs(api_key=ELEVENLABS_API_KEY)
+# openai_client = OpenAI(api_key=OPENAI_API_KEY)
+# elevenlabs_client = ElevenLabs(api_key=ELEVENLABS_API_KEY)

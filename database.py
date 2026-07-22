@@ -17,6 +17,10 @@ class DBHelper:
         inserted_id = self.collection.insert_one(document)
         print('[DBHelper] Document Saved. Id is',inserted_id)
 
+    def save_many(self , documents):
+            inserted_id = self.collection.insert_many(documents)
+            print('[DBHelper] Documents Saved.')
+
      # retrieve can be anyname of your choice eg: fetch, query
     def retrieve(self, condition=None):
         # result = self.collection.find()
