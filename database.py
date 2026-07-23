@@ -1,3 +1,4 @@
+import json
 from pymongo import MongoClient
 from pymongo.server_api import ServerApi
 from config import MONGODB_URI
@@ -45,3 +46,19 @@ class DBHelper:
     def delete(self, condition):
         result = self.collection.delete_one(condition)
         print('[DBHelper] Document Deleted', result)
+
+
+# This is outside of class
+# kind of extra function to save contacts
+
+def save_contacts():
+    file = open("contacts.json",'r')
+    contacts = file.read()
+    contacts_dictionary = json.loads(contacts)
+    print(contacts_dictionary,type(contacts_dictionary))
+    # Capture list of Contacts from JSON
+    contacts_to_save = contacts_dictionary['contacts']
+    db = DBHelper()
+    db.select_collection('Contacts')
+    db.save_many(contacts_to_save)
+    print("Contacts Saved Successfully")
