@@ -1,0 +1,2164 @@
+
+/* ==================================================
+   MARINE — PREMIUM DESIGN SYSTEM
+   ================================================== */
+
+.stApp {
+
+    color-scheme: light dark;
+
+    --ocean: light-dark(#0891B2, #22D3EE);
+    --teal: light-dark(#0D9488, #5EEAD4);
+
+    --marine-surface: light-dark(#FFFFFF, #102531);
+    --marine-text: light-dark(#0F2537, #EAF5FA);
+    --marine-muted: light-dark(#647B89, #9CB5C2);
+
+    --border: light-dark(
+        #DCE8ED,
+        #203B49
+    );
+
+    --shadow: 0 6px 24px light-dark(rgba(15, 70, 90, 0.06), rgba(0, 0, 0, 0.16));
+
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+
+/* ==================================================
+   GLOBAL APPLICATION
+   ================================================== */
+
+[data-testid="stHeader"] {
+    background: transparent;
+}
+
+[data-testid="stAppViewContainer"] {
+    background-image: radial-gradient(
+        ellipse at 100% 0%,
+        rgba(8, 145, 178, 0.045),
+        transparent 45%
+    );
+}
+
+.block-container {
+    max-width: 1600px;
+    padding: 2rem 2.5rem 3rem !important;
+}
+
+h1, h2, h3 {
+    letter-spacing: -0.7px;
+}
+
+h1 {
+    font-size: 2.2rem !important;
+    font-weight: 750 !important;
+}
+
+h2 {
+    font-size: 1.5rem !important;
+    font-weight: 650 !important;
+}
+
+h3 {
+    font-size: 1.1rem !important;
+    font-weight: 650 !important;
+}
+
+p {
+    line-height: 1.65;
+}
+
+hr {
+    border-color: var(--border) !important;
+    margin: 12px 0 !important;
+}
+
+
+/* ==================================================
+   SIDEBAR
+   ================================================== */
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid rgba(128, 155, 170, 0.18);
+}
+
+[data-testid="stSidebarContent"] {
+    background-image: linear-gradient(
+        180deg,
+        rgba(8, 145, 178, 0.035),
+        transparent 75%
+    );
+}
+
+.brand-container {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 0 15px;
+}
+
+.marine-logo {
+    width: 52px;
+    height: 52px;
+    object-fit: contain;
+    flex-shrink: 0;
+    transition: transform 0.25s ease;
+}
+
+.marine-logo:hover {
+    transform: scale(1.05);
+}
+
+.brand-name {
+    font-size: 29px;
+    font-weight: 800;
+    letter-spacing: -1.3px;
+    line-height: 1.1;
+}
+
+.brand-tagline {
+    font-size: 10px;
+    opacity: 0.7;
+    margin-top: 5px;
+}
+
+.sidebar-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    opacity: 0.6;
+    margin: 8px 0;
+}
+
+[data-testid="stSidebar"] [data-testid="stPageLink"] a {
+    padding: 12px 14px;
+    min-height: 44px;
+    border-radius: 11px;
+    font-size: 14px;
+    font-weight: 500;
+    border: 1px solid transparent;
+    transition: all 0.2s ease;
+}
+
+[data-testid="stSidebar"] [data-testid="stPageLink"] a:hover {
+    background: rgba(8, 145, 178, 0.09);
+    border-color: rgba(8, 145, 178, 0.15);
+    transform: translateX(3px);
+}
+
+[data-testid="stSidebar"] a[aria-current="page"],
+[data-testid="stSidebar"] a[data-active="true"] {
+    background: rgba(8, 145, 178, 0.13);
+    border-left: 3px solid #0891B2;
+    font-weight: 650;
+}
+
+
+/* ==================================================
+   SIDEBAR INTELLIGENCE
+   ================================================== */
+
+.intelligence-card {
+    padding: 18px;
+    border-radius: 15px;
+    background: linear-gradient(
+        145deg,
+        rgba(8, 145, 178, 0.12),
+        rgba(20, 184, 166, 0.035)
+    );
+    border: 1px solid rgba(8, 145, 178, 0.18);
+}
+
+.intelligence-icon {
+    width: 35px;
+    height: 35px;
+    border-radius: 10px;
+    background: rgba(8, 145, 178, 0.13);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 12px;
+}
+
+.intelligence-title {
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.intelligence-subtitle {
+    font-size: 11px;
+    opacity: 0.65;
+    margin-top: 5px;
+}
+
+.intelligence-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 13px 0;
+}
+
+.intelligence-description {
+    font-size: 11px;
+    opacity: 0.8;
+}
+
+.marine-copyright {
+    text-align: center;
+    font-size: 9px;
+    letter-spacing: 1.2px;
+    opacity: 0.5;
+    padding: 16px 0;
+}
+
+
+/* ==================================================
+   WORKSPACE HEADER
+   ================================================== */
+
+.workspace-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 10px;
+}
+
+.workspace-title {
+    font-size: 28px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+.workspace-subtitle {
+    font-size: 12px;
+    opacity: 0.65;
+    margin-top: 5px;
+}
+
+.workspace-date {
+    font-size: 11px;
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid rgba(128, 155, 170, 0.2);
+    background: rgba(128, 155, 170, 0.05);
+}
+
+
+/* ==================================================
+   SIGNATURE MARINE HERO
+   ================================================== */
+
+.marine-hero {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 32px 38px;
+    min-height: 260px;
+    border-radius: 22px;
+
+    background: linear-gradient(
+        115deg,
+        light-dark(#F0FAFC, #082D40) 0%,
+        light-dark(#D6EFF0, #0B5363) 55%,
+        light-dark(#B8E5E3, #0D9488) 100%
+    );
+
+    border: 1px solid rgba(8, 145, 178, 0.16);
+    box-shadow: 0 10px 32px rgba(8, 145, 178, 0.10);
+}
+
+.marine-hero-content {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+}
+
+.marine-eyebrow {
+    color: light-dark(#0E7490, #A5F3FC);
+    font-size: 10px;
+    font-weight: 750;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
+}
+
+.marine-hero-title {
+    font-size: clamp(32px, 3.5vw, 46px);
+    font-weight: 750;
+    letter-spacing: -1.8px;
+    line-height: 1.12;
+    color: light-dark(#082F49, #FFFFFF);
+}
+
+.marine-hero-title span {
+    color: light-dark(#0F766E, #A5F3FC);
+}
+
+.marine-hero-description {
+    color: light-dark(#365D6B, #CFFAFE);
+    font-size: 13px;
+    line-height: 1.75;
+    margin-top: 15px;
+}
+
+.marine-hero-tagline {
+    display: inline-block;
+    margin-top: 22px;
+    padding: 11px 16px;
+    border-radius: 9px;
+
+    background: light-dark(
+        #0E7490,
+        rgba(255, 255, 255, 0.13)
+    );
+
+    color: #FFFFFF;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.marine-hero-visual {
+    width: 46%;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.workflow-image {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    object-fit: contain;
+    animation: workflow-float 6s ease-in-out infinite;
+}
+
+@keyframes workflow-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-5px);
+    }
+}
+
+
+/* ==================================================
+   BUTTONS AND QUICK ACTIONS
+   ================================================== */
+
+.stButton > button {
+    min-height: 43px;
+    border-radius: 10px;
+    padding: 10px 16px;
+    font-weight: 600;
+    transition: all 0.2s ease;
+}
+
+.stButton > button:hover {
+    border-color: #0891B2;
+    color: var(--ocean);
+    transform: translateY(-2px);
+}
+
+.stButton > button[kind="primary"] {
+    background: linear-gradient(
+        110deg,
+        #0E7490,
+        #0D9488
+    );
+    color: #FFFFFF;
+    border: none;
+}
+
+.stButton > button[kind="primary"]:hover {
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(8, 145, 178, 0.18);
+}
+
+.st-key-quick_delegate button,
+.st-key-quick_contact button,
+.st-key-quick_assistant button {
+    justify-content: flex-start !important;
+    background: transparent;
+    border: none;
+    padding-left: 0;
+    font-size: 14px;
+    font-weight: 650;
+    box-shadow: none;
+}
+
+.st-key-quick_delegate button:hover,
+.st-key-quick_contact button:hover,
+.st-key-quick_assistant button:hover {
+    background: transparent;
+    color: var(--ocean);
+    box-shadow: none;
+}
+
+.st-key-quick_delegate button span,
+.st-key-quick_contact button span,
+.st-key-quick_assistant button span {
+    color: var(--ocean);
+}
+
+
+/* ==================================================
+   COMPACT STATISTIC CARDS
+   ================================================== */
+
+.marine-compact-stat {
+    position: relative;
+    overflow: hidden;
+
+    padding: 21px;
+    min-height: 115px;
+    border-radius: 15px;
+
+    background: var(--marine-surface);
+    color: var(--marine-text);
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+
+    transition: all 0.25s ease;
+}
+
+.marine-compact-stat:hover {
+    transform: translateY(-3px);
+    border-color: rgba(8, 145, 178, 0.45);
+    box-shadow: 0 8px 24px rgba(8, 145, 178, 0.10);
+}
+
+.compact-stat-heading {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.marine-icon {
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.compact-stat-value {
+    font-size: 33px;
+    font-weight: 750;
+    letter-spacing: -1.2px;
+    line-height: 1.2;
+    margin-top: 15px;
+}
+
+
+/* ==================================================
+   ANALYTICS PANELS
+   ================================================== */
+
+.section-title {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    margin: 15px 0 4px;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stVerticalBlock"][style*="border"] {
+    border-radius: 16px !important;
+}
+
+[data-testid="stVerticalBlockBorderWrapper"] {
+    border-color: var(--border) !important;
+    background: var(--marine-surface);
+    box-shadow: var(--shadow);
+}
+
+[data-testid="stPlotlyChart"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+[data-testid="stProgress"] {
+    border-radius: 20px;
+}
+
+
+/* ==================================================
+   PERFORMANCE
+   ================================================== */
+
+.performance-heading {
+    padding: 8px 0 12px;
+}
+
+.performance-value {
+    font-size: 44px;
+    font-weight: 750;
+    letter-spacing: -1.8px;
+    color: var(--ocean);
+}
+
+.performance-label {
+    font-size: 12px;
+    opacity: 0.7;
+}
+
+.performance-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 11px 0;
+    font-size: 13px;
+    border-bottom: 1px solid var(--border);
+}
+
+.performance-row:last-child {
+    border-bottom: none;
+}
+
+
+/* ==================================================
+   MARINE INSIGHTS
+   ================================================== */
+
+.marine-insight {
+    padding: 22px;
+    border-radius: 15px;
+
+    background: linear-gradient(
+        145deg,
+        rgba(8, 145, 178, 0.10),
+        rgba(20, 184, 166, 0.035)
+    );
+
+    border: 1px solid rgba(8, 145, 178, 0.18);
+}
+
+.insight-symbol {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+    background: rgba(20, 184, 166, 0.12);
+    margin-bottom: 14px;
+}
+
+.insight-eyebrow {
+    color: var(--ocean);
+    font-size: 9px;
+    font-weight: 750;
+    letter-spacing: 1.8px;
+    margin-bottom: 12px;
+}
+
+.insight-headline {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.5px;
+    line-height: 1.3;
+}
+
+.insight-description {
+    font-size: 12px;
+    line-height: 1.7;
+    opacity: 0.75;
+    margin-top: 10px;
+}
+
+.insight-divider {
+    height: 1px;
+    background: var(--border);
+    margin: 16px 0;
+}
+
+.insight-detail {
+    font-size: 12px;
+    line-height: 2;
+    opacity: 0.8;
+}
+
+
+/* ==================================================
+   DAILY ACTIVITY
+   ================================================== */
+
+[data-testid="stMetric"] {
+    padding: 19px 21px;
+    min-height: 105px;
+    background: var(--marine-surface);
+    color: var(--marine-text);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    box-shadow: var(--shadow);
+    transition: all 0.25s ease;
+}
+
+[data-testid="stMetric"]:hover {
+    transform: translateY(-3px);
+    border-color: rgba(8, 145, 178, 0.4);
+}
+
+[data-testid="stMetricLabel"] {
+    font-size: 12px;
+}
+
+[data-testid="stMetricValue"] {
+    font-size: 30px;
+    font-weight: 750;
+}
+
+
+/* ==================================================
+   AI CHAT
+   ================================================== */
+
+[data-testid="stChatMessage"] {
+    background: var(--marine-surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 18px;
+    margin-bottom: 10px;
+}
+
+[data-testid="stChatInput"] {
+    border-radius: 14px;
+}
+
+[data-testid="stChatInput"] textarea {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ai-welcome {
+    text-align: center;
+    padding: 40px 20px 25px;
+}
+
+.ai-orb {
+    width: 75px;
+    height: 75px;
+    margin: 0 auto 22px;
+    border-radius: 22px;
+    background: linear-gradient(
+        145deg,
+        #164E63,
+        #06B6D4,
+        #14B8A6
+    );
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    box-shadow: 0 0 30px rgba(6, 182, 212, 0.18);
+}
+
+.ai-welcome-title {
+    font-size: 30px;
+    font-weight: 750;
+    letter-spacing: -1px;
+}
+
+.ai-welcome-description {
+    max-width: 550px;
+    margin: 12px auto;
+    font-size: 14px;
+    opacity: 0.7;
+}
+
+
+/* ==================================================
+   TASK AND CONTACT CARDS
+   ================================================== */
+
+.task-card,
+.contact-card {
+    background: var(--marine-surface);
+    border: 1px solid var(--border);
+    border-radius: 15px;
+    padding: 20px;
+    margin-bottom: 12px;
+    transition: all 0.2s ease;
+}
+
+.task-card:hover,
+.contact-card:hover {
+    border-color: var(--ocean);
+    transform: translateY(-2px);
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 6px 11px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.status-pending {
+    background: rgba(245, 158, 11, 0.14);
+    color: light-dark(#B77908, #FBBF24);
+}
+
+.status-completed {
+    background: rgba(16, 185, 129, 0.14);
+    color: light-dark(#059669, #34D399);
+}
+
+.status-calling {
+    background: rgba(6, 182, 212, 0.14);
+    color: light-dark(#0891B2, #67E8F9);
+}
+
+.status-failed {
+    background: rgba(239, 68, 68, 0.14);
+    color: light-dark(#DC2626, #FCA5A5);
+}
+
+
+/* ==================================================
+   INPUTS AND COMPONENTS
+   ================================================== */
+
+[data-testid="stTextInput"] input,
+[data-testid="stTextArea"] textarea {
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+[data-testid="stExpander"],
+[data-testid="stAlert"] {
+    border-radius: 12px;
+}
+
+[data-testid="stTabs"] button {
+    padding: 10px 18px;
+}
+
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: rgba(8, 145, 178, 0.25);
+    border-radius: 10px;
+}
+
+
+/* ==================================================
+   FOOTER
+   ================================================== */
+
+.dashboard-footer {
+    text-align: center;
+    font-size: 10px;
+    letter-spacing: 0.5px;
+    opacity: 0.5;
+    padding: 25px 0 5px;
+}
+
+
+/* ==================================================
+   RESPONSIVE DESIGN
+   ================================================== */
+
+@media (max-width: 768px) {
+
+    .block-container {
+        padding: 1.5rem 1rem !important;
+    }
+
+    .workspace-title {
+        font-size: 23px;
+    }
+
+    .marine-hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 25px;
+        gap: 20px;
+    }
+
+    .marine-hero-title {
+        font-size: 34px;
+    }
+
+    .marine-hero-visual {
+        width: 100%;
+    }
+
+    .workflow-image {
+        max-width: 300px;
+    }
+
+    .marine-compact-stat {
+        padding: 16px;
+        min-height: 95px;
+    }
+
+    .compact-stat-value {
+        font-size: 27px;
+    }
+
+    .performance-value {
+        font-size: 35px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+}
+/* ==================================================
+   MARINE — ACTIVE THEME DETECTION
+   ================================================== */
+
+/* Light Mode */
+
+.stApp.st-emotion-cache-1pd0foq {
+    color-scheme: light !important;
+}
+
+/* Dark Mode */
+
+.stApp.st-emotion-cache-pzuk09 {
+    color-scheme: dark !important;
+}
+
+/* ==================================================
+   MARINE — FINAL DASHBOARD POLISH
+   ================================================== */
+
+/* Support both current and older Streamlit container markup. */
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlockBorderWrapper"],
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"][style*="border"],
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"].st-key-lifecycle_panel,
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"].st-key-performance_panel,
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"].st-key-channels_panel,
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"].st-key-insights_panel,
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"].st-key-conversation_panel,
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .st-key-quick_delegate),
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .st-key-quick_contact),
+[data-testid="stMainBlockContainer"] [data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .st-key-quick_assistant) {
+    background: var(--marine-surface);
+    border: 1px solid var(--border) !important;
+    border-radius: 16px !important;
+    box-shadow: var(--shadow);
+}
+
+/* Keyed panels will be enabled in the next dashboard.py step. */
+.st-key-quick_delegate_card,
+.st-key-quick_contact_card,
+.st-key-quick_assistant_card {
+    background: var(--marine-surface);
+    border: 1px solid var(--border) !important;
+    border-radius: 15px !important;
+    box-shadow: var(--shadow);
+    transition: border-color .2s ease, box-shadow .2s ease;
+}
+.st-key-quick_delegate_card:hover,
+.st-key-quick_contact_card:hover,
+.st-key-quick_assistant_card:hover {
+    border-color: var(--ocean) !important;
+    box-shadow: 0 6px 20px rgba(8,145,178,.12);
+}
+.st-key-quick_delegate button,
+.st-key-quick_contact button,
+.st-key-quick_assistant button {
+    justify-content: flex-start !important;
+    color: var(--ocean) !important;
+    padding: 8px 4px !important;
+    font-weight: 650 !important;
+}
+.st-key-quick_delegate button p,
+.st-key-quick_contact button p,
+.st-key-quick_assistant button p { font-weight: 650; }
+
+.workspace-subtitle, .brand-tagline, .intelligence-subtitle,
+.intelligence-description, .performance-label, .insight-description,
+.insight-detail, [data-testid="stCaptionContainer"] {
+    color: var(--marine-muted);
+    opacity: 1;
+}
+.intelligence-icon img { width: 22px; height: 22px; display: block; }
+.marine-compact-stat, [data-testid="stMetric"] { box-shadow: var(--shadow); }
+/* =========================================
+   MARINE — AI CALLS PAGE
+========================================= */
+
+/* Voice Intelligence Hero */
+
+.marine-calls-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    min-height: 210px;
+    padding: 32px 36px;
+    gap: 24px;
+}
+
+.marine-calls-hero-content {
+    position: relative;
+    z-index: 2;
+    flex: 1;
+}
+
+.marine-calls-description {
+    color: var(--marine-text);
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 520px;
+    margin-top: 12px;
+    margin-bottom: 0;
+    opacity: 0.85;
+}
+
+/* Voice Intelligence Illustration */
+
+.marine-voice-visual {
+    width: 250px;
+    height: 180px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.marine-voice-ring {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+
+    background: light-dark(
+        rgba(255, 255, 255, 0.65),
+        rgba(255, 255, 255, 0.08)
+    );
+
+    border: 1px solid light-dark(
+        rgba(8, 145, 178, 0.35),
+        rgba(153, 246, 228, 0.45)
+    );
+
+    box-shadow:
+        0 0 0 16px rgba(45, 212, 191, 0.08),
+        0 0 0 32px rgba(45, 212, 191, 0.05),
+        0 0 35px rgba(45, 212, 191, 0.15);
+}
+
+.marine-voice-ring::before {
+    content: "";
+    position: absolute;
+    inset: -24px;
+    border: 1px dashed rgba(45, 212, 191, 0.4);
+    border-radius: 50%;
+}
+
+/* Animated Voice Waveform */
+
+.marine-wave {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    height: 65px;
+}
+
+.marine-wave span {
+    display: block;
+    width: 6px;
+    height: 30px;
+    border-radius: 10px;
+
+    background: linear-gradient(
+        180deg,
+        light-dark(#0891B2, #A5F3FC),
+        light-dark(#0D9488, #5EEAD4)
+    );
+
+    animation: marine-wave-motion
+        1.5s ease-in-out infinite;
+}
+
+.marine-wave span:nth-child(1) {
+    height: 18px;
+    animation-delay: 0.1s;
+}
+
+.marine-wave span:nth-child(2) {
+    height: 32px;
+    animation-delay: 0.2s;
+}
+
+.marine-wave span:nth-child(3) {
+    height: 48px;
+    animation-delay: 0.3s;
+}
+
+.marine-wave span:nth-child(4) {
+    height: 62px;
+    animation-delay: 0.4s;
+}
+
+.marine-wave span:nth-child(5) {
+    height: 48px;
+    animation-delay: 0.5s;
+}
+
+.marine-wave span:nth-child(6) {
+    height: 32px;
+    animation-delay: 0.6s;
+}
+
+.marine-wave span:nth-child(7) {
+    height: 18px;
+    animation-delay: 0.7s;
+}
+
+@keyframes marine-wave-motion {
+    0%, 100% {
+        transform: scaleY(0.65);
+    }
+
+    50% {
+        transform: scaleY(1);
+    }
+}
+
+/* Responsive Hero */
+
+@media (max-width: 768px) {
+
+    .marine-calls-hero {
+        padding: 24px;
+        min-height: 180px;
+    }
+
+    .marine-voice-visual {
+        width: 140px;
+        height: 140px;
+    }
+
+    .marine-voice-ring {
+        width: 95px;
+        height: 95px;
+    }
+
+    .marine-wave {
+        transform: scale(0.75);
+    }
+}
+
+@media (max-width: 480px) {
+
+    .marine-calls-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .marine-voice-visual {
+        align-self: center;
+    }
+}
+
+/* Reduced Motion Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .marine-wave span {
+        animation: none;
+    }
+}
+/* =========================================
+   MARINE — CALL CARDS & CONVERSATIONS
+========================================= */
+
+/* Call cards and operations panel */
+
+.stApp:has(.marine-calls-hero)
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--marine-surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 8px;
+    transition: border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.stApp:has(.marine-calls-hero)
+[data-testid="stVerticalBlockBorderWrapper"]:hover {
+    border-color: var(--ocean);
+    box-shadow: 0 4px 18px rgba(8, 145, 178, 0.06);
+}
+
+/* Navigation tabs */
+
+.stApp:has(.marine-calls-hero)
+[data-baseweb="tab-list"] {
+    gap: 24px;
+}
+
+.stApp:has(.marine-calls-hero)
+[data-baseweb="tab"] {
+    font-weight: 600;
+    padding: 12px 4px;
+}
+
+/* Search and filter fields */
+
+.stApp:has(.marine-calls-hero)
+[data-baseweb="input"],
+.stApp:has(.marine-calls-hero)
+[data-baseweb="select"] > div {
+    border-radius: 12px;
+    background: var(--marine-surface);
+}
+
+/* Conversation transcript */
+
+.stApp:has(.marine-calls-hero)
+[data-testid="stChatMessage"] {
+    background: light-dark(#F0F8FA, #0B202C);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 8px;
+}
+
+/* AI avatar */
+
+.stApp:has(.marine-calls-hero)
+[data-testid="stChatMessageAvatarAssistant"] {
+    background: light-dark(#D6F1F1, #123D49);
+    color: var(--teal);
+}
+
+/* User avatar */
+
+.stApp:has(.marine-calls-hero)
+[data-testid="stChatMessageAvatarUser"] {
+    background: light-dark(#E3EEF5, #203746);
+    color: var(--marine-text);
+}
+
+/* Transcript expander */
+
+.stApp:has(.marine-calls-hero)
+[data-testid="stExpander"] details {
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: var(--marine-surface);
+}
+
+/* Disabled call execution button */
+
+.stApp:has(.marine-calls-hero)
+button:disabled {
+    opacity: 0.45 !important;
+    cursor: not-allowed !important;
+}
+/* =========================================
+   MARINE — CONTACTS PAGE
+========================================= */
+
+/* Hero Section */
+
+.marine-contacts-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    min-height: 210px;
+    padding: 32px 36px;
+    gap: 24px;
+}
+
+.marine-contacts-hero-content {
+    flex: 1;
+    position: relative;
+    z-index: 2;
+}
+
+.marine-contacts-description {
+    color: var(--marine-text);
+    font-size: 14px;
+    line-height: 1.7;
+    max-width: 520px;
+    margin-top: 12px;
+    margin-bottom: 0;
+    opacity: 0.85;
+}
+
+
+/* =========================================
+   ANIMATED NETWORK ILLUSTRATION
+========================================= */
+
+.marine-network-visual {
+    position: relative;
+    width: 250px;
+    height: 180px;
+    flex-shrink: 0;
+}
+
+.marine-network-orbit {
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    border-radius: 50%;
+    border: 1px dashed rgba(45, 212, 191, 0.55);
+    box-shadow: 0 0 0 18px rgba(45, 212, 191, 0.06);
+}
+
+.marine-network-center {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 76px;
+    height: 76px;
+    border-radius: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        135deg,
+        #0891B2,
+        #0D9488
+    );
+
+    color: white;
+    font-size: 34px;
+    font-weight: 800;
+
+    border: 1px solid rgba(255, 255, 255, 0.35);
+
+    box-shadow: 0 8px 30px rgba(13, 148, 136, 0.3);
+
+    z-index: 2;
+}
+
+.marine-network-node {
+    position: absolute;
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+
+    background: light-dark(
+        #E9FAFA,
+        #17616C
+    );
+
+    border: 1px solid light-dark(
+        #8CCFD2,
+        #5EEAD4
+    );
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    box-shadow: 0 4px 18px rgba(8, 145, 178, 0.15);
+
+    animation: marine-node-float 3s ease-in-out infinite;
+}
+
+/* Person icon */
+
+.marine-network-node span {
+    position: relative;
+    width: 22px;
+    height: 25px;
+}
+
+.marine-network-node span::before {
+    content: "";
+    position: absolute;
+    top: 1px;
+    left: 7px;
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: var(--teal);
+}
+
+.marine-network-node span::after {
+    content: "";
+    position: absolute;
+    bottom: 1px;
+    left: 2px;
+    width: 19px;
+    height: 12px;
+    border-radius: 12px 12px 4px 4px;
+    background: var(--teal);
+}
+
+.node-one {
+    top: 12px;
+    left: 40px;
+}
+
+.node-two {
+    top: 12px;
+    right: 40px;
+    animation-delay: 0.5s;
+}
+
+.node-three {
+    bottom: 12px;
+    left: 40px;
+    animation-delay: 1s;
+}
+
+.node-four {
+    bottom: 12px;
+    right: 40px;
+    animation-delay: 1.5s;
+}
+
+@keyframes marine-node-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-6px);
+    }
+}
+
+
+/* =========================================
+   PREMIUM CONTACT CARDS
+========================================= */
+
+.marine-contact-card {
+    background: var(--marine-surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    padding: 24px;
+    min-height: 155px;
+    margin-bottom: 8px;
+
+    box-shadow: 0 4px 18px rgba(8, 145, 178, 0.04);
+
+    transition: transform 0.2s ease,
+                border-color 0.2s ease,
+                box-shadow 0.2s ease;
+}
+
+.marine-contact-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--ocean);
+    box-shadow: 0 8px 24px rgba(8, 145, 178, 0.10);
+}
+
+.marine-contact-header {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.marine-contact-avatar {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: light-dark(
+        #DDF3F5,
+        #143D49
+    );
+
+    color: var(--ocean);
+    font-size: 22px;
+    font-weight: 700;
+
+    border: 1px solid var(--border);
+}
+
+.marine-contact-identity {
+    flex: 1;
+    min-width: 0;
+}
+
+.marine-contact-name {
+    color: var(--marine-text);
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 5px;
+    overflow-wrap: anywhere;
+}
+
+.marine-contact-detail {
+    color: var(--marine-muted);
+    font-size: 13px;
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.marine-contact-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-top: 1px solid var(--border);
+    margin-top: 20px;
+    padding-top: 14px;
+
+    font-size: 13px;
+    color: var(--marine-muted);
+}
+
+.marine-contact-footer strong {
+    color: var(--ocean);
+    background: light-dark(
+        #E3F4F6,
+        #123844
+    );
+
+    padding: 5px 12px;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+
+/* =========================================
+   CONTACT ASSISTANT & FORM
+========================================= */
+
+.stApp:has(.marine-contacts-hero)
+[data-testid="stVerticalBlockBorderWrapper"] {
+    background: var(--marine-surface);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 8px;
+}
+
+.stApp:has(.marine-contacts-hero)
+[data-testid="stChatMessage"] {
+    background: light-dark(#F5FAFC, #102531);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin-bottom: 8px;
+}
+
+.stApp:has(.marine-contacts-hero)
+[data-testid="stChatMessageAvatarAssistant"] {
+    background: light-dark(#D6F1F1, #123D49);
+    color: var(--teal);
+}
+
+.stApp:has(.marine-contacts-hero)
+[data-testid="stChatMessageAvatarUser"] {
+    background: light-dark(#E3EEF5, #203746);
+    color: var(--marine-text);
+}
+
+.stApp:has(.marine-contacts-hero)
+[data-baseweb="tab-list"] {
+    gap: 24px;
+}
+
+.stApp:has(.marine-contacts-hero)
+[data-baseweb="tab"] {
+    font-weight: 600;
+    padding: 12px 4px;
+}
+
+.stApp:has(.marine-contacts-hero)
+[data-testid="stForm"] {
+    background: var(--marine-surface);
+    border: none;
+    border-radius: 16px;
+    padding: 20px;
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .marine-contacts-hero {
+        padding: 24px;
+    }
+
+    .marine-network-visual {
+        width: 200px;
+        transform: scale(0.85);
+    }
+
+    .marine-contact-card {
+        padding: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .marine-contacts-hero {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .marine-network-visual {
+        align-self: center;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .marine-network-node {
+        animation: none;
+    }
+
+    .marine-contact-card {
+        transition: none;
+    }
+}
+/* =====================================================
+   MARINE — AI ASSISTANT
+   ===================================================== */
+
+/* AI HERO */
+
+.marine-ai-hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+    min-height: 220px;
+    padding: 32px 36px;
+    gap: 24px;
+}
+
+.marine-ai-hero-content {
+    flex: 1;
+    position: relative;
+    z-index: 2;
+    min-width: 0;
+}
+
+.marine-ai-hero-description {
+    color: var(--marine-text);
+    font-size: 14px;
+    line-height: 1.8;
+    max-width: 560px;
+    margin-top: 12px;
+    margin-bottom: 0;
+    opacity: 0.85;
+}
+
+
+/* =====================================================
+   ANIMATED AI ILLUSTRATION
+   ===================================================== */
+
+.marine-ai-visual {
+    position: relative;
+    width: 260px;
+    height: 190px;
+    flex-shrink: 0;
+}
+
+.marine-ai-glow {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+        circle,
+        rgba(94, 234, 212, 0.30),
+        transparent 68%
+    );
+    animation: marine-ai-pulse 4s ease-in-out infinite;
+}
+
+.marine-ai-orbit {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    border-radius: 50%;
+}
+
+.marine-ai-orbit.orbit-one {
+    width: 170px;
+    height: 170px;
+    border: 1px dashed light-dark(
+        #0891B2,
+        rgba(153, 246, 228, 0.65)
+    );
+    animation: marine-ai-rotate 24s linear infinite;
+}
+
+.marine-ai-orbit.orbit-two {
+    width: 130px;
+    height: 130px;
+    border: 1px solid light-dark(
+        rgba(8, 145, 178, 0.35),
+        rgba(153, 246, 228, 0.30)
+    );
+    transform: translate(-50%, -50%);
+    box-shadow:
+        0 0 0 12px rgba(94, 234, 212, 0.06);
+}
+
+.marine-ai-core {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 105px;
+    height: 105px;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 32px;
+
+    background: linear-gradient(
+        145deg,
+        light-dark(#E4FAFA, #17616C),
+        light-dark(#BCE9E8, #104552)
+    );
+
+    border: 1px solid rgba(94, 234, 212, 0.55);
+
+    box-shadow:
+        0 12px 40px rgba(13, 148, 136, 0.25),
+        inset 0 0 25px rgba(94, 234, 212, 0.12);
+
+    z-index: 2;
+}
+
+.marine-ai-core span {
+    font-size: 85px;
+    line-height: 1;
+    color: light-dark(#0D9488, #99F6E4);
+    text-shadow: 0 0 25px rgba(94, 234, 212, 0.5);
+    animation: marine-ai-float 4s ease-in-out infinite;
+}
+
+.marine-ai-spark {
+    position: absolute;
+    color: light-dark(#0D9488, #CCFBF1);
+    animation: marine-ai-float 3s ease-in-out infinite;
+}
+
+.marine-ai-spark.spark-one {
+    top: 10px;
+    right: 28px;
+    font-size: 30px;
+}
+
+.marine-ai-spark.spark-two {
+    bottom: 12px;
+    left: 28px;
+    font-size: 24px;
+    animation-delay: 0.8s;
+}
+
+.marine-ai-spark.spark-three {
+    top: 40px;
+    left: 25px;
+    font-size: 15px;
+    animation-delay: 1.5s;
+}
+
+
+/* AI ANIMATIONS */
+
+@keyframes marine-ai-rotate {
+    from {
+        transform: translate(-50%, -50%) rotate(0deg);
+    }
+    to {
+        transform: translate(-50%, -50%) rotate(360deg);
+    }
+}
+
+@keyframes marine-ai-float {
+    0%, 100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-7px);
+    }
+}
+
+@keyframes marine-ai-pulse {
+    0%, 100% {
+        opacity: 0.6;
+        transform: scale(0.95);
+    }
+    50% {
+        opacity: 1;
+        transform: scale(1.12);
+    }
+}
+
+
+/* =====================================================
+   MARINE INTELLIGENCE IDENTITY
+   ===================================================== */
+
+.marine-ai-identity {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+    background: var(--marine-surface);
+    border: 1px solid var(--border);
+    border-radius: 18px;
+
+    padding: 20px 24px;
+
+    box-shadow: 0 4px 20px rgba(8, 145, 178, 0.04);
+}
+
+.marine-ai-identity-icon {
+    width: 56px;
+    height: 56px;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 16px;
+
+    background: light-dark(#DDF3F5, #143D49);
+    border: 1px solid var(--border);
+
+    color: var(--teal);
+    font-size: 36px;
+}
+
+.marine-ai-identity-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.marine-ai-identity-name {
+    color: var(--marine-text);
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.marine-ai-identity-caption {
+    color: var(--marine-muted);
+    font-size: 13px;
+}
+
+.marine-ai-status {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background: light-dark(#E0F5F0, #123D38);
+    color: light-dark(#087F69, #5EEAD4);
+
+    border: 1px solid light-dark(#BCE8DD, #24594E);
+    border-radius: 30px;
+
+    padding: 7px 14px;
+
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.marine-ai-status::before {
+    content: "";
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: currentColor;
+}
+
+
+/* =====================================================
+   QUICK ACTION CARDS
+   ===================================================== */
+
+.marine-ai-action {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    min-height: 145px;
+    gap: 10px;
+}
+
+.marine-ai-action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 48px;
+    height: 48px;
+
+    background: light-dark(#E1F4F6, #143D49);
+    color: var(--ocean);
+
+    border: 1px solid var(--border);
+    border-radius: 14px;
+
+    font-size: 27px;
+    font-weight: 600;
+
+    transition:
+        transform 0.2s ease,
+        background 0.2s ease;
+}
+
+.marine-ai-action-title {
+    color: var(--marine-text);
+    font-size: 15px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.marine-ai-action-description {
+    color: var(--marine-muted);
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* QUICK ACTION CONTAINERS */
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlockBorderWrapper"]:has(.marine-ai-action) {
+
+    background: var(--marine-surface) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 18px !important;
+
+    box-shadow: 0 4px 18px rgba(8, 145, 178, 0.04);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlockBorderWrapper"]:has(.marine-ai-action):hover {
+
+    transform: translateY(-4px);
+
+    border-color: var(--ocean) !important;
+
+    box-shadow: 0 10px 30px rgba(8, 145, 178, 0.12);
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlockBorderWrapper"]:has(.marine-ai-action):hover
+.marine-ai-action-icon {
+
+    transform: scale(1.06);
+}
+
+
+/* EXPLORE BUTTONS */
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlockBorderWrapper"]:has(.marine-ai-action)
+button {
+
+    background: light-dark(#EDF8FA, #123441) !important;
+    color: var(--ocean) !important;
+
+    border: 1px solid var(--border) !important;
+    border-radius: 10px !important;
+
+    font-weight: 600 !important;
+
+    transition: all 0.2s ease;
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlockBorderWrapper"]:has(.marine-ai-action)
+button:hover {
+
+    background: #0891B2 !important;
+    border-color: #0891B2 !important;
+    color: #FFFFFF !important;
+}
+
+
+/* =====================================================
+   CONVERSATION PANEL
+   ===================================================== */
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlockBorderWrapper"]:has([data-testid="stChatInput"]):not(:has(.marine-ai-hero)) {
+
+    background: var(--marine-surface) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 20px !important;
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stChatMessage"] {
+
+    background: light-dark(#F3F9FB, #0B1D29) !important;
+    border: 1px solid var(--border) !important;
+    border-radius: 16px !important;
+
+    padding: 20px !important;
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stChatMessageAvatarAssistant"] {
+
+    background: linear-gradient(
+        135deg,
+        #0891B2,
+        #0D9488
+    ) !important;
+
+    color: #FFFFFF !important;
+    border-radius: 10px !important;
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stChatMessageAvatarUser"] {
+
+    background: light-dark(#DDEEF5, #254453) !important;
+    color: var(--marine-text) !important;
+    border-radius: 10px !important;
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stChatInput"] {
+
+    border-radius: 14px !important;
+}
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stChatInput"] textarea {
+
+    color: var(--marine-text) !important;
+}
+
+
+/* =====================================================
+   ASSISTANT FOOTER
+   ===================================================== */
+
+.marine-ai-footer {
+    text-align: center;
+    color: var(--marine-muted);
+    font-size: 12px;
+    letter-spacing: 0.3px;
+    padding: 18px 0 8px;
+}
+
+
+/* =====================================================
+   RESPONSIVE DESIGN
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .marine-ai-hero {
+        padding: 28px;
+    }
+
+    .marine-ai-visual {
+        width: 210px;
+    }
+
+    .marine-ai-action {
+        min-height: 165px;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .marine-ai-hero {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 26px;
+    }
+
+    .marine-ai-visual {
+        width: 100%;
+        height: 190px;
+    }
+
+    .marine-ai-identity {
+        flex-wrap: wrap;
+        padding: 16px;
+    }
+
+    .marine-ai-action {
+        min-height: 130px;
+    }
+}
+
+@media (max-width: 480px) {
+
+    .marine-ai-status {
+        margin-left: 0;
+    }
+
+    .marine-ai-identity-name {
+        font-size: 16px;
+    }
+
+    .marine-ai-hero-description {
+        font-size: 13px;
+    }
+}
+
+
+/* ACCESSIBILITY — REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .marine-ai-glow,
+    .marine-ai-orbit,
+    .marine-ai-core span,
+    .marine-ai-spark {
+        animation: none !important;
+    }
+}
+/* =====================================================
+   AI ASSISTANT — FINAL VISUAL POLISH
+   ===================================================== */
+
+/* Solid quick-action cards */
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .marine-ai-action) {
+
+    background: var(--marine-surface) !important;
+
+    border: 1px solid var(--border) !important;
+
+    border-radius: 18px !important;
+
+    padding: 20px !important;
+
+    box-shadow: 0 4px 18px rgba(8, 145, 178, 0.05);
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+
+/* Card hover */
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .marine-ai-action):hover {
+
+    transform: translateY(-3px);
+
+    border-color: var(--ocean) !important;
+
+    box-shadow: 0 8px 24px rgba(8, 145, 178, 0.12);
+}
+
+
+/* Remove excessive empty space */
+
+.marine-ai-action {
+    min-height: 125px;
+    gap: 10px;
+}
+
+
+/* Premium Explore buttons */
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .marine-ai-action)
+button {
+
+    background: light-dark(
+        #E6F5F7,
+        #143844
+    ) !important;
+
+    color: var(--ocean) !important;
+
+    border: 1px solid light-dark(
+        #C7E5EA,
+        #24505D
+    ) !important;
+
+    border-radius: 10px !important;
+
+    font-weight: 600 !important;
+}
+
+
+/* Button hover */
+
+.stApp:has(.marine-ai-hero)
+[data-testid="stVerticalBlock"]:has(> [data-testid="stElementContainer"] .marine-ai-action)
+button:hover {
+
+    background: #0891B2 !important;
+
+    color: #FFFFFF !important;
+
+    border-color: #0891B2 !important;
+}
+
+
+/* Slightly more compact identity panel */
+
+.marine-ai-identity {
+    padding: 18px 22px;
+}
+
+
+/* Responsive card spacing */
+
+@media (max-width: 900px) {
+
+    .marine-ai-action {
+        min-height: 145px;
+    }
+}

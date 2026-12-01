@@ -1,0 +1,42 @@
+
+# ==========================================
+# MARINE — THEME CONFIGURATION
+# ==========================================
+
+[theme]
+primaryColor = "#0891B2"
+font = "sans serif"
+
+# Light Mode
+[theme.light]
+primaryColor = "#0891B2"
+backgroundColor = "#F0F7FA"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#0F2537"
+
+# Dark Mode
+[theme.dark]
+primaryColor = "#22D3EE"
+backgroundColor = "#071520"
+secondaryBackgroundColor = "#102531"
+textColor = "#EAF5FA"
+
+# Light Sidebar
+[theme.light.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#E7F2F7"
+textColor = "#0F2537"
+primaryColor = "#0891B2"
+
+# Dark Sidebar
+[theme.dark.sidebar]
+backgroundColor = "#0B1D29"
+secondaryBackgroundColor = "#16313F"
+textColor = "#EAF5FA"
+primaryColor = "#22D3EE"
+
+[client]
+toolbarMode = "viewer"
+
+[browser]
+gatherUsageStats = false

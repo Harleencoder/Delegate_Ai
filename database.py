@@ -1,7 +1,14 @@
 import json
 from pymongo import MongoClient
 from pymongo.server_api import ServerApi
-from config import MONGODB_URI
+from config import MONGODB_URI,DB_Name
+
+#Datbase References to perform direct CRUD Operations
+mongo_client = MongoClient(MONGODB_URI, server_api=ServerApi('1'))
+db = mongo_client[DB_Name]
+tasks_collection = db['tasks']
+contacts_collection = db['contacts']
+
 
 class DBHelper:
 
@@ -40,12 +47,14 @@ class DBHelper:
                 '$set': document_to_update
             }
         )
-        print('[DBHelper] Document Updated', result)
+        print('[DBHelper] Document Updated', result.modified_count)
+        return result
 
 
     def delete(self, condition):
         result = self.collection.delete_one(condition)
-        print('[DBHelper] Document Deleted', result)
+        print('[DBHelper] Document Deleted', result.deleted_count)
+        return result
 
 
 # This is outside of class
